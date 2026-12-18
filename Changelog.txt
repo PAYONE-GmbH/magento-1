@@ -1,6 +1,7 @@
+Bugfixes
+
+* admin views for transactions, transaction status and API protocol now escape all stored values before output (security fix, GHSA-22hf-wj5v-p5j8)
+
 Maintenance
 
-* removed Ideal bankqrouptypes
-* extended regex and error messages
-* code adjustments
-* tested with 19.5.2
+* tested with OpenMage 19.5.3
