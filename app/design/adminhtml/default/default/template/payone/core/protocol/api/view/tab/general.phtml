@@ -40,10 +40,10 @@ $data = $this->getApi();
                         ?>
                         <tr class="<?php echo (++$i % 2) ? 'payone-even' : 'payone-odd' ?>">
                             <td class="label">
-                                <label><?php echo $key ?></label>
+                                <label><?php echo $this->escapeHtml($key) ?></label>
                             </td>
                             <td class="label">
-                                <strong><?php echo $value ?></strong>
+                                <strong><?php echo $this->escapeHtml($value) ?></strong>
                             </td>
                         </tr>
                         <?php } ?>
@@ -66,10 +66,10 @@ $data = $this->getApi();
                         ?>
                         <tr class="<?php echo (++$i % 2) ? 'payone-even' : 'payone-odd' ?>">
                             <td class="label">
-                                <label><?php echo $key ?></label>
+                                <label><?php echo $this->escapeHtml($key) ?></label>
                             </td>
                             <td class="label">
-                                <strong><?php echo $value ?></strong>
+                                <strong><?php echo $this->escapeHtml($value) ?></strong>
                             </td>
                         </tr>
                         <?php } ?>
@@ -92,7 +92,7 @@ $data = $this->getApi();
                             <label><?php echo $this->helper('payone_core')->__('ID') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getId() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getId()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -100,7 +100,7 @@ $data = $this->getApi();
                             <label><?php echo $this->helper('payone_core')->__('Reference') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getReference() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getReference()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -108,7 +108,7 @@ $data = $this->getApi();
                             <label><?php echo $this->helper('payone_core')->__('Request') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getRequest() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getRequest()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -116,7 +116,7 @@ $data = $this->getApi();
                             <label><?php echo $this->helper('payone_core')->__('Response') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getResponse() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getResponse()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -124,7 +124,7 @@ $data = $this->getApi();
                             <label><?php echo $this->helper('payone_core')->__('Mode') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getMode() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getMode()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -132,7 +132,7 @@ $data = $this->getApi();
                             <label><?php echo $this->helper('payone_core')->__('Merchant-ID') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getMid() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getMid()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -140,7 +140,7 @@ $data = $this->getApi();
                             <label><?php echo $this->helper('payone_core')->__('Portal-ID') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getPortalid() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getPortalid()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -148,7 +148,7 @@ $data = $this->getApi();
                             <label><?php echo $this->helper('payone_core')->__('Account-ID') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getAid() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getAid()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -156,7 +156,7 @@ $data = $this->getApi();
                             <label><?php echo $this->helper('payone_core')->__('Created At') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $this->getLocaleDatetime($data->getCreatedAt()) ?></strong>
+                            <strong><?php echo $this->escapeHtml($this->getLocaleDatetime($data->getCreatedAt())) ?></strong>
                         </td>
                     </tr>
                 </table>

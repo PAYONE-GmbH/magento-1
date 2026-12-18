@@ -40,7 +40,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Store-ID') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getStoreId() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getStoreId()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -48,7 +48,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Order-ID') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getOrderId() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getOrderId()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -56,7 +56,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Txid') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getTxid() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getTxid()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -64,7 +64,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Last Txaction') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getLastTxaction() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getLastTxaction()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -72,7 +72,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Clearingtype') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getClearingtype() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getClearingtype()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -80,7 +80,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Txtime') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getTxtime() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getTxtime()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -88,7 +88,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Currency') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getCurrency() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getCurrency()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -96,7 +96,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('User-ID') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getUserid() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getUserid()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -104,7 +104,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Customer-ID') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getCustomerid() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getCustomerid()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -112,7 +112,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Reference') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getReference() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getReference()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -120,7 +120,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Last Sequence-Number') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getLastSequencenumber() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getLastSequencenumber()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -128,7 +128,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Receivable') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getReceivable() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getReceivable()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -136,7 +136,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Balance') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getBalance() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getBalance()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -144,7 +144,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Failed Reason') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getFailedcause() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getFailedcause()) ?></strong>
                         </td>
                     </tr>
                 </table>
@@ -165,7 +165,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Mode') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getMode() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getMode()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -173,7 +173,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Merchant-ID') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getMid() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getMid()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -181,7 +181,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Account-ID') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getAid() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getAid()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -189,7 +189,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Portal-ID') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getPortalid() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getPortalid()) ?></strong>
                         </td>
                     </tr>
                 </table>
@@ -210,7 +210,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Product-ID') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getProductid() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getProductid()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -218,7 +218,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Access-ID') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getAccessid() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getAccessid()) ?></strong>
                         </td>
                     </tr>
                 </table>
@@ -239,7 +239,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Reminderlevel') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getReminderlevel() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getReminderlevel()) ?></strong>
                         </td>
                     </tr>
                 </table>
@@ -260,7 +260,7 @@ $data = $this->getTransaction();
                              <label><?php echo $this->helper('payone_core')->__('Created At') ?></label>
                          </td>
                          <td class="label">
-                             <strong><?php echo $this->getLocaleDatetime($data->getCreatedAt()) ?></strong>
+                             <strong><?php echo $this->escapeHtml($this->getLocaleDatetime($data->getCreatedAt())) ?></strong>
                          </td>
                      </tr>
                     <tr>
@@ -268,7 +268,7 @@ $data = $this->getTransaction();
                             <label><?php echo $this->helper('payone_core')->__('Updated At') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $this->getLocaleDatetime($data->getUpdatedAt()) ?></strong>
+                            <strong><?php echo $this->escapeHtml($this->getLocaleDatetime($data->getUpdatedAt())) ?></strong>
                         </td>
                     </tr>
                 </table>

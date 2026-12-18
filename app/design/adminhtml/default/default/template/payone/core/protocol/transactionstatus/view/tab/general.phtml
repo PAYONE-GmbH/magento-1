@@ -40,10 +40,10 @@ $data = $this->getTransactionStatus();
                         ?>
                         <tr class="<?php echo (++$i % 2) ? 'payone-even' : 'payone-odd' ?>">
                             <td class="label">
-                                <label><?php echo $key ?></label>
+                                <label><?php echo $this->escapeHtml($key) ?></label>
                             </td>
                             <td class="label">
-                                <strong><?php echo is_array($value) ? Mage::helper('core')->jsonEncode($value) : $value ?></strong>
+                                <strong><?php echo $this->escapeHtml(is_array($value) ? Mage::helper('core')->jsonEncode($value) : $value) ?></strong>
                             </td>
                         </tr>
                         <?php } ?>
@@ -66,7 +66,7 @@ $data = $this->getTransactionStatus();
                             <label><?php echo $this->helper('payone_core')->__('ID') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getId() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getId()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -74,7 +74,7 @@ $data = $this->getTransactionStatus();
                             <label><?php echo $this->helper('payone_core')->__('Order-ID') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getOrderId() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getOrderId()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -82,7 +82,7 @@ $data = $this->getTransactionStatus();
                             <label><?php echo $this->helper('payone_core')->__('Failed Reason') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getFailedcause() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getFailedcause()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -90,7 +90,7 @@ $data = $this->getTransactionStatus();
                             <label><?php echo $this->helper('payone_core')->__('Created At') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $this->getLocaleDatetime($data->getCreatedAt()) ?></strong>
+                            <strong><?php echo $this->escapeHtml($this->getLocaleDatetime($data->getCreatedAt())) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -98,7 +98,7 @@ $data = $this->getTransactionStatus();
                             <label><?php echo $this->helper('payone_core')->__('Updated At') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $this->getLocaleDatetime($data->getUpdatedAt()) ?></strong>
+                            <strong><?php echo $this->escapeHtml($this->getLocaleDatetime($data->getUpdatedAt())) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -106,7 +106,7 @@ $data = $this->getTransactionStatus();
                             <label><?php echo $this->helper('payone_core')->__('Processing Status') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $data->getProcessingStatus() ?></strong>
+                            <strong><?php echo $this->escapeHtml($data->getProcessingStatus()) ?></strong>
                         </td>
                     </tr>
                     <tr>
@@ -114,7 +114,7 @@ $data = $this->getTransactionStatus();
                             <label><?php echo $this->helper('payone_core')->__('Processed At') ?></label>
                         </td>
                         <td class="label">
-                            <strong><?php echo $this->getLocaleDatetime($data->getProcessedAt()) ?></strong>
+                            <strong><?php echo $this->escapeHtml($this->getLocaleDatetime($data->getProcessedAt())) ?></strong>
                         </td>
                     </tr>
                 </table>
